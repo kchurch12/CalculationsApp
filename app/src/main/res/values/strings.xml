@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">Calculations App</string>
+    <string name="label_plus">plus</string>
+    <string name="hint_num">0</string>
+    <string name="btn_calculate">Calculate</string>
+    <string name="op_add">Add</string>
+    <string name="op_sub">Subtract</string>
+    <string name="op_mul">Multiply</string>
+</resources>
